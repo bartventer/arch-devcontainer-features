@@ -2,7 +2,7 @@
   "packages": [
     {
       "name": "curl",
-      "version": "8.23.0-2",
+      "version": "8.24.0-1",
       "versionScheme": "archlinux"
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "name": "nodejs",
-      "version": "26.14.0-1",
+      "version": "26.15.0-1",
       "versionScheme": "archlinux"
     },
     {
